@@ -1,0 +1,1 @@
+import{B as o}from"./BFegAfhP.js";import{P as r}from"./BQmPhscq.js";import{c as e,b as t,a,F as s,o as m}from"./BtYDGRIY.js";import"./kkfQxkW4.js";import"./BkXtjkM_.js";import"./Co1asHkx.js";import"./BrO2xPHz.js";import"./DJBx9RRG.js";const c={class:"mt-5"},k={__name:"pilots",setup(p){return(i,n)=>(m(),e(s,null,[t(o),a("div",c,[t(r)])],64))}};export{k as default};
